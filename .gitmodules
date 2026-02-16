@@ -1,0 +1,12 @@
+[submodule "app1/my-vue-app/shared/src"]
+	path = app1/my-vue-app/shared/src
+	url = https://github.com/Zeeshan-web-developer/shared.git
+[submodule "app1/my-vue-app/common/src"]
+	path = app1/my-vue-app/common/src
+	url = https://github.com/Zeeshan-web-developer/shared.git
+[submodule "app1/my-vue-app/comp"]
+	path = app1/my-vue-app/comp
+	url = https://github.com/Zeeshan-web-developer/shared.git
+[submodule "app1/my-vue-app/commons"]
+	path = app1/my-vue-app/commons
+	url = https://github.com/Zeeshan-web-developer/shared.git
